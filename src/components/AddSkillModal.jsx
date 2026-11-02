@@ -1,4 +1,10 @@
 import React, { useEffect, useRef, useState } from "react";
+import { CheckIcon as Check } from "@phosphor-icons/react/dist/csr/Check";
+import { ImageIcon as Image } from "@phosphor-icons/react/dist/csr/Image";
+import { LightningIcon as Lightning } from "@phosphor-icons/react/dist/csr/Lightning";
+import { PlusIcon as Plus } from "@phosphor-icons/react/dist/csr/Plus";
+import { TextAaIcon as TextAa } from "@phosphor-icons/react/dist/csr/TextAa";
+import { XIcon as X } from "@phosphor-icons/react/dist/csr/X";
 import {
   collection,
   addDoc,
@@ -80,7 +86,7 @@ const AddSkillModal = ({
           <div>
             <div className="add-skill-modal-title">
               <div className="add-skill-modal-icon">
-                <i className="ph-fill ph-lightning"></i>
+                <Lightning weight="fill" className="ph-lightning" />
               </div>
 
               <div>
@@ -99,7 +105,7 @@ const AddSkillModal = ({
             onClick={closeModal}
             className="add-skill-modal-close"
           >
-            <i className="ph ph-x"></i>
+            <X className="ph-x" />
           </button>
         </div>
 
@@ -110,7 +116,7 @@ const AddSkillModal = ({
             <label>Skill Name</label>
 
             <div className="add-skill-input-wrapper">
-              <i className="ph ph-text-aa"></i>
+              <TextAa className="ph-text-aa" />
               <input
                 autoComplete="off"
                 onChange={(e) => setSkillName(e.target.value)}
@@ -126,7 +132,7 @@ const AddSkillModal = ({
             <label>Skill Image/Icon</label>
 
             <div className="add-skill-input-wrapper">
-              <i className="ph ph-image"></i>
+              <Image className="ph-image" />
               <input
                 onChange={(e) => setSkillImage(e.target.files[0])}
                 ref={fileInput}
@@ -155,7 +161,7 @@ const AddSkillModal = ({
               {loading ? (
                 <span className="loader"></span>
               ) : (
-                <i className={`ph ph-${editSkill ? "check" : "plus"}`}></i>
+                {editSkill ? <Check className="ph-check" /> : <Plus className="ph-plus" />}
               )}
               {loading
                 ? editSkill

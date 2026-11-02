@@ -1,4 +1,13 @@
 import { useContext, useEffect, useRef, useState } from "react";
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import { faArrowLeft, faArrowRight, faArrowUp, faBars, faGlobe, faXmark } from "@fortawesome/free-solid-svg-icons";
+import { faGithub, faLinkedinIn } from "@fortawesome/free-brands-svg-icons";
+import { faEnvelope } from "@fortawesome/free-regular-svg-icons";
+import { BriefcaseIcon as Briefcase } from "@phosphor-icons/react/dist/csr/Briefcase";
+import { DownloadSimpleIcon as DownloadSimple } from "@phosphor-icons/react/dist/csr/DownloadSimple";
+import { EnvelopeIcon as Envelope } from "@phosphor-icons/react/dist/csr/Envelope";
+import { HouseIcon as House } from "@phosphor-icons/react/dist/csr/House";
+import { UserIcon as User } from "@phosphor-icons/react/dist/csr/User";
 import { useNavigate } from "react-router-dom";
 import { DataContext } from "../context/DataContext.jsx";
 import Resume from "../images/Shariq Ali - Resume.pdf";
@@ -137,53 +146,54 @@ const Home = () => {
             className={`mobile-menu-container ${showMobileMenu ? "active" : ""}`}
           >
             <div className="mobile-menu">
-              <i
+              <FontAwesomeIcon
+                icon={faXmark}
+                className="fa-xmark"
                 onClick={() => setShowMobileMenu(false)}
-                className="fa-solid fa-xmark"
-              ></i>
+              />
               <div className="mobile-menu-links" ref={mobileMenuLinks}>
                 <a
                   onClick={(e) => activeLink(e.target)}
                   href="#home"
                   className="link active"
                 >
-                  <i className="ph-bold ph-house"></i> Home
+                  <House weight="bold" className="ph-house" /> Home
                 </a>
                 <a
                   onClick={(e) => activeLink(e.target)}
                   href="#about"
                   className="link"
                 >
-                  <i className="ph-bold ph-user"></i> About
+                  <User weight="bold" className="ph-user" /> About
                 </a>
                 <a
                   onClick={(e) => activeLink(e.target)}
                   href="#projects"
                   className="link"
                 >
-                  <i className="ph-bold ph-briefcase"></i> Projects
+                  <Briefcase weight="bold" className="ph-briefcase" /> Projects
                 </a>
                 <a
                   onClick={(e) => activeLink(e.target)}
                   href="#contact"
                   className="link"
                 >
-                  <i className="ph-bold ph-envelope"></i> Contact
+                  <Envelope weight="bold" className="ph-envelope" /> Contact
                 </a>
                 <div className="hr"></div>
                 <div className="social-links">
                   <a href="https://github.com/shariq-ali-30" target="_blank">
-                    <i className="fa-brands fa-github"></i>
+                    <FontAwesomeIcon icon={faGithub} className="fa-github" />
                   </a>
                   <a href="http://linkedin.com/in/shariqali30" target="_blank">
-                    <i className="fa-brands fa-linkedin-in"></i>
+                    <FontAwesomeIcon icon={faLinkedinIn} className="fa-linkedin-in" />
                   </a>
                   <a
                     href="mailto:shariq3072007@gmail.com"
                     aria-label="Send Email"
                     target="_blank"
                   >
-                    <i className="fa-regular fa-envelope"></i>
+                    <FontAwesomeIcon icon={faEnvelope} className="fa-envelope" />
                   </a>
                 </div>
               </div>
@@ -194,7 +204,7 @@ const Home = () => {
               className="menu-icon"
               onClick={() => setShowMobileMenu(true)}
             >
-              <i className="fa-solid fa-bars"></i>
+              <FontAwesomeIcon icon={faBars} className="fa-bars" />
             </button>
           </div>
         </nav>
@@ -219,22 +229,22 @@ const Home = () => {
               className="view-project-btn"
               id="view-projects-cta"
             >
-              View Projects <i className="fa-solid fa-arrow-right"></i>
+              View Projects <FontAwesomeIcon icon={faArrowRight} className="fa-arrow-right" />
             </a>
             <a href="#contact" id="contact-me-cta">
-              Contact me <i className="fa-regular fa-envelope"></i>
+              Contact me <FontAwesomeIcon icon={faEnvelope} className="fa-envelope" />
             </a>
           </div>
 
           <div className="social-links">
             <a href="https://github.com/shariq-ali-30" target="_blank">
-              <i className="fa-brands fa-github"></i>
+              <FontAwesomeIcon icon={faGithub} className="fa-github" />
             </a>
             <a href="http://linkedin.com/in/shariqali30" target="_blank">
-              <i className="fa-brands fa-linkedin-in"></i>
+              <FontAwesomeIcon icon={faLinkedinIn} className="fa-linkedin-in" />
             </a>
             <a href="mailto:shariq3072007@gmail.com" target="_blank">
-              <i className="fa-regular fa-envelope"></i>
+              <FontAwesomeIcon icon={faEnvelope} className="fa-envelope" />
             </a>
           </div>
         </section>
@@ -252,7 +262,7 @@ const Home = () => {
                 ideas into real-world products.
               </p>
               <a href={Resume} download className="resume-btn">
-                Download My Resume <i className="ph ph-download-simple"></i>
+                Download My Resume <DownloadSimple className="ph-download-simple" />
               </a>
             </div>
 
@@ -290,7 +300,7 @@ const Home = () => {
                 }}
                 className="all-projects-btn"
               >
-                View All Projects <i className="fa-solid fa-arrow-right"></i>
+                View All Projects <FontAwesomeIcon icon={faArrowRight} className="fa-arrow-right" />
               </button>
             </div>
           </div>
@@ -398,7 +408,7 @@ const Home = () => {
                             rel="noreferrer"
                             href={project.githubLink}
                           >
-                            <i className="fa-brands fa-github"></i> GitHub
+                            <FontAwesomeIcon icon={faGithub} className="fa-github" /> GitHub
                           </a>
 
                           <div className="hr-y"></div>
@@ -408,7 +418,7 @@ const Home = () => {
                             rel="noreferrer"
                             href={project.liveLink}
                           >
-                            <i className="fa-solid fa-globe"></i> Live Demo
+                            <FontAwesomeIcon icon={faGlobe} className="fa-globe" /> Live Demo
                           </a>
                         </div>
                       </div>
@@ -424,13 +434,14 @@ const Home = () => {
           <div className="container">
             <nav className="navbar">
               <div>
-                <i
+                <FontAwesomeIcon
+                  icon={faArrowLeft}
+                  className="fa-arrow-left"
                   onClick={() => {
                     setShowAllProjects(false);
                     document.body.style.overflow = "auto";
                   }}
-                  className="fa-solid fa-arrow-left"
-                ></i>
+                />
                 <h2>All Projects</h2>
               </div>
             </nav>
@@ -540,7 +551,7 @@ const Home = () => {
                                 rel="noreferrer"
                                 href={project.githubLink}
                               >
-                                <i className="fa-brands fa-github"></i> GitHub
+                                <FontAwesomeIcon icon={faGithub} className="fa-github" /> GitHub
                               </a>
 
                               <div className="hr-y"></div>
@@ -550,7 +561,7 @@ const Home = () => {
                                 rel="noreferrer"
                                 href={project.liveLink}
                               >
-                                <i className="fa-solid fa-globe"></i> Live Demo
+                                <FontAwesomeIcon icon={faGlobe} className="fa-globe" /> Live Demo
                               </a>
                             </div>
                           </div>
@@ -575,21 +586,21 @@ const Home = () => {
           </div>
           <div className="right">
             <div>
-              <i className="fa-regular fa-envelope"></i>
+              <FontAwesomeIcon icon={faEnvelope} className="fa-envelope" />
               <h3>Email</h3>
               <a href="mailto:shariq3072007@gmail.com" target="_blank">
                 shariq3072007@gmail.com
               </a>
             </div>
             <div>
-              <i className="fa-brands fa-linkedin-in"></i>
+              <FontAwesomeIcon icon={faLinkedinIn} className="fa-linkedin-in" />
               <h3>LinkedIn</h3>
               <a href="http://linkedin.com/in/shariqali30" target="_blank">
                 linkedin.com/in/shariqali30
               </a>
             </div>
             <div>
-              <i className="fa-brands fa-github"></i>
+              <FontAwesomeIcon icon={faGithub} className="fa-github" />
               <h3>GitHub</h3>
               <a href="https://github.com/shariq-ali-30" target="_blank">
                 github.com/shariq-ali-30
@@ -603,7 +614,7 @@ const Home = () => {
           SA<span>.</span>
         </h1>
         <p className="copyright-text">2026 Shariq Ali. All rights reserved.</p>
-        <i className="fa-solid fa-arrow-up scrollTop" onClick={goTop}></i>
+        <FontAwesomeIcon icon={faArrowUp} className="scrollTop fa-arrow-up" onClick={goTop} />
       </footer>
     </>
   );

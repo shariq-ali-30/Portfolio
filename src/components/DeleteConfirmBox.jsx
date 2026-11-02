@@ -1,3 +1,5 @@
+import { TrashIcon as Trash } from "@phosphor-icons/react/dist/csr/Trash";
+import { XIcon as X } from "@phosphor-icons/react/dist/csr/X";
 import { deleteDoc, doc } from "firebase/firestore";
 import { db } from "../Firebase/firebase";
 
@@ -29,7 +31,7 @@ const DeleteConfirmBox = ({
             <div className="delete-modal">
                 <div className="delete-modal-header">
                     <div className="delete-modal-icon">
-                        <i className="ph ph-trash"></i>
+                        <Trash className="ph-trash" />
                     </div>
 
                     <button
@@ -37,7 +39,7 @@ const DeleteConfirmBox = ({
                         className="delete-modal-close"
                         onClick={closeModal}
                     >
-                        <i className="ph ph-x"></i>
+                        <X className="ph-x" />
                     </button>
                 </div>
 
@@ -66,7 +68,7 @@ const DeleteConfirmBox = ({
                         type="button"
                         className="delete-modal-confirm-btn"
                     >
-                        <i className="ph ph-trash"></i>
+                        <Trash className="ph-trash" />
                         Delete {itemToDelete?.deleteType}
                     </button>
                 </div>

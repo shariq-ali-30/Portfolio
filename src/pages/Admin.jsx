@@ -1,4 +1,10 @@
 import { useContext, useState } from "react";
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import { faPlus } from "@fortawesome/free-solid-svg-icons";
+import { BriefcaseIcon as Briefcase } from "@phosphor-icons/react/dist/csr/Briefcase";
+import { LightningIcon as Lightning } from "@phosphor-icons/react/dist/csr/Lightning";
+import { PencilSimpleIcon as PencilSimple } from "@phosphor-icons/react/dist/csr/PencilSimple";
+import { TrashIcon as Trash } from "@phosphor-icons/react/dist/csr/Trash";
 import AddProjectModal from "../components/AddProjectModal";
 import AddSkillModal from "../components/AddSkillModal";
 import DeleteConfirmBox from "../components/DeleteConfirmBox";
@@ -27,7 +33,7 @@ const Admin = () => {
                 <div className="admin-card-header">
                   <div className="admin-heading">
                     <div className="admin-heading-icon">
-                      <i className="ph-fill ph-briefcase"></i>
+                      <Briefcase weight="fill" className="ph-briefcase" />
                     </div>
 
                     <div>
@@ -41,7 +47,7 @@ const Admin = () => {
                     onClick={() => setIsAddProjectModalOpen(true)}
                     className="admin-add-btn"
                   >
-                    <i className="fa-solid fa-plus"></i>
+                    <FontAwesomeIcon icon={faPlus} className="fa-plus" />
                     Add Project
                   </button>
                 </div>
@@ -79,7 +85,7 @@ const Admin = () => {
                         }}
                         className="admin-action edit"
                       >
-                        <i className="ph ph-pencil-simple"></i>
+                        <PencilSimple className="ph-pencil-simple" />
                       </button>
 
                       <button
@@ -93,7 +99,7 @@ const Admin = () => {
                         }}
                         className="admin-action delete"
                       >
-                        <i className="ph ph-trash"></i>
+                        <Trash className="ph-trash" />
                       </button>
                     </div>
                   </div>
@@ -104,7 +110,7 @@ const Admin = () => {
                 <div className="admin-card-header">
                   <div className="admin-heading">
                     <div className="admin-heading-icon skill">
-                      <i className="ph-fill ph-lightning"></i>
+                      <Lightning weight="fill" className="ph-lightning" />
                     </div>
 
                     <div>
@@ -118,7 +124,7 @@ const Admin = () => {
                     onClick={() => setIsAddSkillModalOpen(true)}
                     className="admin-add-btn"
                   >
-                    <i className="fa-solid fa-plus"></i>
+                    <FontAwesomeIcon icon={faPlus} className="fa-plus" />
                     Add Skill
                   </button>
                 </div>
@@ -141,7 +147,7 @@ const Admin = () => {
                         }}
                         className="admin-action edit"
                       >
-                        <i className="ph ph-pencil-simple"></i>
+                        <PencilSimple className="ph-pencil-simple" />
                       </button>
 
                       <button
@@ -155,7 +161,7 @@ const Admin = () => {
                         }}
                         className="admin-action delete"
                       >
-                        <i className="ph ph-trash"></i>
+                        <Trash className="ph-trash" />
                       </button>
                     </div>
                   </div>

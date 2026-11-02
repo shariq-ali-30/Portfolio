@@ -277,7 +277,7 @@ body {
   background-color: var(--mobile-menu-active-link-bg);
 }
 
-.navbar .mobile-menu .link i {
+.navbar .mobile-menu .link svg {
   font-size: 22px;
 }
 
@@ -472,7 +472,7 @@ section {
   background-color: var(--btn-bg-hover);
 }
 
-.about-section > div .about a i {
+.about-section > div .about a svg {
   font-size: 18px;
 }
 
@@ -706,7 +706,7 @@ section {
   .project-card-footer
   .links
   a
-  i {
+  svg {
   font-size: 20px;
 }
 
@@ -716,7 +716,7 @@ section {
   .project-card-footer
   .links
   a
-  i.fa-globe {
+  .fa-globe {
   font-size: 19px;
 }
 
@@ -893,7 +893,7 @@ section {
   gap: 16px;
 }
 
-.all-projects-container .navbar > div i {
+.all-projects-container .navbar > div svg {
   height: 40px;
   width: 40px;
   border-radius: 50%;
@@ -907,7 +907,7 @@ section {
   transition: color 0.2s ease;
 }
 
-.all-projects-container .navbar > div i:hover {
+.all-projects-container .navbar > div svg:hover {
   color: var(--primary-text);
 }
 
@@ -949,7 +949,7 @@ section {
   white-space: nowrap;
 }
 
-.contact-section .right div i {
+.contact-section .right div svg {
   font-size: 30px;
   color: var(--primary-text);
 }
@@ -988,7 +988,7 @@ section {
   color: var(--nav-links-text);
 }
 
-.footer i {
+.footer svg {
   height: 40px;
   width: 40px;
   border-radius: 50%;
@@ -1122,7 +1122,7 @@ section {
   background-color: #071222;
 }
 
-.input-wrapper > i {
+.input-wrapper > svg {
   color: var(--nav-links-text);
   font-size: 15px;
   width: 18px;
@@ -1645,7 +1645,7 @@ section {
   background-color: #071222;
 }
 
-.add-project-input-wrapper > i {
+.add-project-input-wrapper > svg {
   width: 17px;
   flex-shrink: 0;
   color: var(--nav-links-text);
@@ -1685,7 +1685,7 @@ section {
   padding-top: 1px;
 }
 
-.textarea-wrapper > i {
+.textarea-wrapper > svg {
   margin-top: clamp(12px, 2vw, 13px);
 }
 
@@ -1768,13 +1768,13 @@ section {
   font-size: clamp(10px, 1.2vw, 10px);
 }
 
-.selected-technologies .admin-tech i {
+.selected-technologies .admin-tech svg {
   font-size: clamp(11px, 1.5vw, 11px);
   cursor: pointer;
   opacity: 0.7;
 }
 
-.selected-technologies .admin-tech i:hover {
+.selected-technologies .admin-tech svg:hover {
   opacity: 1;
 }
 
@@ -1818,13 +1818,13 @@ section {
   border-color: var(--primary-blue);
 }
 
-.custom-checkbox i {
+.custom-checkbox svg {
   opacity: 0;
   transform: scale(0.5);
   transition: 0.15s ease;
 }
 
-.featured-checkbox input:checked + .custom-checkbox i {
+.featured-checkbox input:checked + .custom-checkbox svg {
   opacity: 1;
   transform: scale(1);
 }
@@ -1898,7 +1898,7 @@ section {
   border-color: var(--primary-hover-blue);
 }
 
-.add-project-save-btn i {
+.add-project-save-btn svg {
   font-size: clamp(13px, 2vw, 14px);
 }
 
@@ -2058,7 +2058,7 @@ section {
   background-color: #071222;
 }
 
-.add-skill-input-wrapper > i {
+.add-skill-input-wrapper > svg {
   width: 17px;
   flex-shrink: 0;
   color: var(--nav-links-text);
@@ -2158,7 +2158,7 @@ section {
   border-color: var(--primary-hover-blue);
 }
 
-.add-skill-save-btn i {
+.add-skill-save-btn svg {
   font-size: clamp(13px, 2vw, 14px);
 }
 
@@ -2330,7 +2330,7 @@ button:disabled {
   background-color: #b91c1c;
 }
 
-.delete-modal-confirm-btn i {
+.delete-modal-confirm-btn svg {
   font-size: clamp(13px, 2vw, 14px);
 }
 

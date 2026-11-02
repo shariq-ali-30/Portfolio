@@ -1,4 +1,9 @@
 import { useState } from "react";
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import { faArrowLeft, faArrowRight, faLock } from "@fortawesome/free-solid-svg-icons";
+import { faEnvelope } from "@fortawesome/free-regular-svg-icons";
+import { EyeIcon as Eye } from "@phosphor-icons/react/dist/csr/Eye";
+import { EyeSlashIcon as EyeSlash } from "@phosphor-icons/react/dist/csr/EyeSlash";
 import { Navigate, useNavigate } from "react-router-dom";
 import { signInWithEmailAndPassword } from "firebase/auth";
 import { auth } from "../Firebase/firebase";
@@ -65,7 +70,7 @@ const Login = ({setUser}) => {
             <label htmlFor="email">Email</label>
 
             <div className="input-wrapper">
-              <i className="fa-regular fa-envelope"></i>
+              <FontAwesomeIcon icon={faEnvelope} className="fa-envelope" />
 
               <input
                 id="email"
@@ -83,7 +88,7 @@ const Login = ({setUser}) => {
             <label htmlFor="password">Password</label>
 
             <div className="input-wrapper">
-              <i className="fa-solid fa-lock"></i>
+              <FontAwesomeIcon icon={faLock} className="fa-lock" />
 
               <input
                 id="password"
@@ -100,9 +105,7 @@ const Login = ({setUser}) => {
                 className="password-toggle"
                 onClick={() => setShowPassword(!showPassword)}
               >
-                <i
-                  className={`ph ${showPassword ? "ph-eye-slash" : "ph-eye"}`}
-                ></i>
+                {showPassword ? <EyeSlash className="ph-eye-slash" /> : <Eye className="ph-eye" />}
               </button>
             </div>
           </div>
@@ -115,12 +118,12 @@ const Login = ({setUser}) => {
             disabled={loading ? true : false}
           >
             {loading ? "Logging in..." : "Login"}
-            {!loading && <i className="fa-solid fa-arrow-right"></i>}
+            {!loading && <FontAwesomeIcon icon={faArrowRight} className="fa-arrow-right" />}
           </button>
         </form>
 
         <button className="back-btn" onClick={() => navigate("/")}>
-          <i className="fa-solid fa-arrow-left"></i>
+          <FontAwesomeIcon icon={faArrowLeft} className="fa-arrow-left" />
           Back to portfolio
         </button>
       </div>

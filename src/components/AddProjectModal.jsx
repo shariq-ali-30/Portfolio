@@ -1,4 +1,14 @@
 import React, { useEffect, useRef, useState } from "react";
+import { AlignLeftIcon as AlignLeft } from "@phosphor-icons/react/dist/csr/AlignLeft";
+import { BriefcaseIcon as Briefcase } from "@phosphor-icons/react/dist/csr/Briefcase";
+import { CheckIcon as Check } from "@phosphor-icons/react/dist/csr/Check";
+import { CodeIcon as Code } from "@phosphor-icons/react/dist/csr/Code";
+import { GlobeIcon as Globe } from "@phosphor-icons/react/dist/csr/Globe";
+import { GithubLogoIcon as GithubLogo } from "@phosphor-icons/react/dist/csr/GithubLogo";
+import { ImageIcon as Image } from "@phosphor-icons/react/dist/csr/Image";
+import { PlusIcon as Plus } from "@phosphor-icons/react/dist/csr/Plus";
+import { TextAaIcon as TextAa } from "@phosphor-icons/react/dist/csr/TextAa";
+import { XIcon as X } from "@phosphor-icons/react/dist/csr/X";
 import { uploadImage } from "../cloudinary/cloudinary";
 import { db } from "../Firebase/firebase";
 import {
@@ -144,7 +154,7 @@ const AddProjectModal = ({
           <div>
             <div className="add-project-modal-title">
               <div className="add-project-modal-icon">
-                <i className="ph-fill ph-briefcase"></i>
+                <Briefcase weight="fill" className="ph-briefcase" />
               </div>
 
               <div>
@@ -163,7 +173,7 @@ const AddProjectModal = ({
             disabled={loading ? true : false}
             className="add-project-modal-close"
           >
-            <i className="ph ph-x"></i>
+            <X className="ph-x" />
           </button>
         </div>
 
@@ -174,7 +184,7 @@ const AddProjectModal = ({
             <label>Project Name</label>
 
             <div className="add-project-input-wrapper">
-              <i className="ph ph-text-aa"></i>
+              <TextAa className="ph-text-aa" />
               <input
                 required
                 autoComplete="off"
@@ -192,7 +202,7 @@ const AddProjectModal = ({
             <label>Description</label>
 
             <div className="add-project-input-wrapper textarea-wrapper">
-              <i className="ph ph-align-left"></i>
+              <AlignLeft className="ph-align-left" />
 
               <textarea
                 required
@@ -211,7 +221,7 @@ const AddProjectModal = ({
             <label>Project Image</label>
 
             <div className="add-project-input-wrapper">
-              <i className="ph ph-image"></i>
+              <Image className="ph-image" />
               <input
                 required={!editProject}
                 disabled={loading ? true : false}
@@ -228,7 +238,7 @@ const AddProjectModal = ({
               <label>GitHub Link</label>
 
               <div className="add-project-input-wrapper">
-                <i className="ph ph-github-logo"></i>
+                <GithubLogo className="ph-github-logo" />
                 <input
                   required
                   autoComplete="off"
@@ -246,7 +256,7 @@ const AddProjectModal = ({
               <label>Live Link</label>
 
               <div className="add-project-input-wrapper">
-                <i className="ph ph-globe"></i>
+                <Globe className="ph-globe" />
                 <input
                   required
                   autoComplete="off"
@@ -266,7 +276,7 @@ const AddProjectModal = ({
 
             <div className="add-project-tech-input">
               <div className="add-project-input-wrapper">
-                <i className="ph ph-code"></i>
+                <Code className="ph-code" />
 
                 <input
                   ref={technologyRef}
@@ -282,7 +292,7 @@ const AddProjectModal = ({
                   type="button"
                   className="add-tech-btn"
                 >
-                  <i className="ph ph-plus"></i>
+                  <Plus className="ph-plus" />
                 </button>
               </div>
 
@@ -293,10 +303,7 @@ const AddProjectModal = ({
                     className={`admin-tech ${tech.toLowerCase().replace(" ", "-")}`}
                   >
                     {tech}
-                    <i
-                      onClick={() => removeTechnologies(tech)}
-                      className="ph ph-x"
-                    ></i>
+                    <X onClick={() => removeTechnologies(tech)} className="ph-x" />
                   </span>
                 ))}
               </div>
@@ -313,7 +320,7 @@ const AddProjectModal = ({
               />
 
               <span className="custom-checkbox">
-                <i className="ph ph-check"></i>
+                <Check className="ph-check" />
               </span>
 
               <span>
@@ -341,7 +348,7 @@ const AddProjectModal = ({
               {loading ? (
                 <span className="loader"></span>
               ) : (
-                <i className={`ph ph-${editProject ? "check" : "plus"}`}></i>
+                {editProject ? <Check className="ph-check" /> : <Plus className="ph-plus" />}
               )}
               {loading
                 ? editProject

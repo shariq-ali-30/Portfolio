@@ -161,7 +161,7 @@ const AddSkillModal = ({
               {loading ? (
                 <span className="loader"></span>
               ) : (
-                {editSkill ? <Check className="ph-check" /> : <Plus className="ph-plus" />}
+                editSkill ? <Check className="ph-check" /> : <Plus className="ph-plus" />
               )}
               {loading
                 ? editSkill

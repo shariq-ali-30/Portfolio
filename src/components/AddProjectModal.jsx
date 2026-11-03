@@ -348,7 +348,7 @@ const AddProjectModal = ({
               {loading ? (
                 <span className="loader"></span>
               ) : (
-                {editProject ? <Check className="ph-check" /> : <Plus className="ph-plus" />}
+                editProject ? <Check className="ph-check" /> : <Plus className="ph-plus" />
               )}
               {loading
                 ? editProject

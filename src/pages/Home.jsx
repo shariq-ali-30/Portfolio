@@ -614,7 +614,7 @@ const Home = () => {
           SA<span>.</span>
         </h1>
         <p className="copyright-text">2026 Shariq Ali. All rights reserved.</p>
-        <FontAwesomeIcon icon={faArrowUp} className="scrollTop fa-arrow-up" onClick={goTop} />
+        <div><FontAwesomeIcon icon={faArrowUp} className="scrollTop fa-arrow-up" onClick={goTop} /></div>
       </footer>
     </>
   );
